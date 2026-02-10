@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-german-metafictional-individual-collective",
+  "title": "The Woolen Quiet of the River",
+  "tagline": "In a city of curated memories, a man haunted by a digital ghost must decide whether to preserve the collective past or dissolve into his own.",
+  "target_words": 72372,
+  "actual_words": 72372,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Memory as Architecture",
+    "The Ghost in the Machine",
+    "The Erosion of Self",
+    "The Palimpsest of a City"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Granular Sleet of Berlin",
+      "words": 6579
+    },
+    {
+      "ch": 2,
+      "title": "A Storage Closet of Acquiescence",
+      "words": 6579
+    },
+    {
+      "ch": 3,
+      "title": "The Hospice of Dignified Wildness",
+      "words": 6579
+    },
+    {
+      "ch": 4,
+      "title": "Stone Dreaming in Resonant Gel",
+      "words": 6579
+    },
+    {
+      "ch": 5,
+      "title": "The Forest That Decays",
+      "words": 6579
+    },
+    {
+      "ch": 6,
+      "title": "The Verdict of Floating Memory",
+      "words": 6579
+    },
+    {
+      "ch": 7,
+      "title": "A Dissolution Into Rushing Ink",
+      "words": 6579
+    },
+    {
+      "ch": 8,
+      "title": "The Woolen Quiet of the River",
+      "words": 6579
+    },
+    {
+      "ch": 9,
+      "title": "On the Skin of a Bubble",
+      "words": 6579
+    },
+    {
+      "ch": 10,
+      "title": "The Hum Below Hearing",
+      "words": 6579
+    },
+    {
+      "ch": 11,
+      "title": "Keeper of the Threshold",
+      "words": 6579
+    }
+  ]
+}
